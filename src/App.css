@@ -1,38 +1,251 @@
+
+:root {
+  --primary-color: #007bff;     
+  --secondary-color: #343a40; 
+  --light-grey: #f8f9fa;      
+  --text-color: #495057;      
+  --card-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  --card-radius: 8px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Lato', sans-serif; 
+  background-color: var(--light-grey);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Roboto Slab', serif; 
+  color: var(--secondary-color);
+  font-weight: 700;
+  margin-top: 0;
+}
+
+h2 {
+  font-size: 1.8em;
+  border-bottom: 3px solid var(--primary-color);
+  padding-bottom: 8px;
+  margin-bottom: 25px;
+  display: inline-block;
+}
+
+p {
+  font-size: 1.05em;
+  margin-bottom: 15px;
+}
+
+
 .App {
-  text-align: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.main-content-wrapper {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  flex-wrap: wrap; 
+  gap: 30px;
+  margin: 30px 0;
+}
+
+.left-column {
+  flex: 2; 
+  min-width: 300px; 
+}
+
+.right-column {
+  flex: 1; 
+  min-width: 300px; 
+}
+
+
+.cv-section {
+  background: #ffffff;
+  border-radius: var(--card-radius);
+  box-shadow: var(--card-shadow);
+  padding: 30px;
+  margin-bottom: 30px;
+  transition: all 0.3s ease;
+}
+
+.cv-section:hover {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+
+.intro-header {
+  background: linear-gradient(135deg, var(--primary-color), #0056b3);
   color: white;
+  padding: 50px 40px;
+  margin-top: 30px;
+  border-radius: var(--card-radius);
+  text-align: center;
+  box-shadow: var(--card-shadow);
 }
 
-.App-link {
-  color: #61dafb;
+.intro-header h1 {
+  color: white;
+  font-size: 3.5em;
+  margin: 0;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.intro-header .degree {
+  font-family: 'Lato', sans-serif;
+  font-size: 1.5em;
+  font-weight: 300;
+  margin: 10px 0;
+  opacity: 0.9;
+}
+
+.contact-info {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 20px;
+  font-size: 1.1em;
+}
+
+.contact-info p {
+  margin: 0;
+}
+
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 0;
+  margin: 0;
+  list-style-type: none;
+}
+
+.skill-category {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.skill-category h4 {
+  font-size: 1.3em;
+  margin-bottom: 12px;
+}
+
+.skill-tag {
+  background-color: #eef4ff;
+  color: #0056b3;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 0.95em;
+  font-weight: 500;
+  display: inline-block;
+  transition: all 0.2s ease;
+}
+
+.skill-tag:hover {
+  background-color: #007bff;
+  color: white;
+  transform: translateY(-2px);
+}
+
+
+.project-item {
+  margin-bottom: 25px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 25px;
+}
+
+.project-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+
+.project-item h3 {
+  font-size: 1.4em;
+  color: var(--primary-color);
+  margin-bottom: 5px;
+}
+
+.project-item .tools {
+  font-style: italic;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 10px;
+  font-size: 1em;
+}
+
+
+.education-item {
+  position: relative;
+  padding-left: 20px;
+  border-left: 3px solid var(--primary-color);
+  margin-bottom: 20px;
+}
+
+.education-item h3 {
+  font-size: 1.3em;
+  margin-bottom: 2px;
+}
+
+.education-item .university {
+  font-size: 1.1em;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.education-item .date {
+  font-style: italic;
+  color: #777;
+}
+
+.education-item h4 {
+    font-size: 1.1em;
+    margin: 15px 0 10px 0;
+}
+
+.education-item ul {
+    padding-left: 20px;
+}
+
+
+.footer {
+  text-align: center;
+  padding: 30px;
+  margin-top: 20px;
+  background: var(--secondary-color);
+  color: #adb5bd;
+  border-radius: var(--card-radius) var(--card-radius) 0 0;
+}
+
+.footer p {
+  margin: 0;
+}
+
+.footer a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.footer a:hover {
+  color: var(--primary-color);
+}
+
+
+@media (max-width: 768px) {
+  .main-content-wrapper {
+    flex-direction: column;
   }
-  to {
-    transform: rotate(360deg);
+  
+  .intro-header h1 {
+    font-size: 2.5em;
+  }
+  
+  .contact-info {
+    flex-direction: column;
+    gap: 10px;
   }
 }
